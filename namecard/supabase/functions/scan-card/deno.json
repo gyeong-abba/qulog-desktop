@@ -6,6 +6,7 @@
   },
   "tasks": {
     "dev": "deno run --allow-net --allow-env --env-file=.env index.ts",
-    "check": "deno check index.ts"
+    "try": "deno run --allow-net --allow-env --allow-read --env-file=.env try.ts",
+    "check": "deno check index.ts try.ts handler_test.ts"
   }
 }

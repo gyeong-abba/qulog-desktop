@@ -90,6 +90,13 @@ npm run typecheck           # 앱 타입 검사
 npm run test:function       # 인식 서버 테스트 (Deno 필요, 실제 API는 부르지 않아요)
 ```
 
+앱 없이 실제 명함 사진으로 인식 품질만 먼저 보고 싶으면 (`.env` 에 `ANTHROPIC_API_KEY` 필요, 5MB 이하 사진):
+
+```bash
+cd supabase/functions/scan-card
+deno task try ~/Desktop/명함.jpg      # 뽑힌 항목을 JSON으로 보여 줘요
+```
+
 ## 모델과 비용
 
 기본 모델은 `claude-opus-5-5` 이고 `effort: low` 로 불러요. 사진 한 장은 대략 입력 2천 토큰, 출력 수백 토큰이라 **명함 한 장에 2센트(약 30원) 안팎**이에요.
