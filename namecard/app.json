@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "명함 스캐너",
+    "slug": "namecard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.namecard"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.namecard"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "명함에서 읽은 정보를 연락처에 저장하려면 연락처 접근 권한이 필요해요."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "사진첩에 있는 명함 사진을 가져오려면 사진 접근 권한이 필요해요.",
+          "cameraPermission": "명함을 촬영하려면 카메라 권한이 필요해요.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "react-native-document-scanner-plugin",
+        {
+          "cameraPermission": "명함을 촬영하려면 카메라 권한이 필요해요."
+        }
+      ]
+    ],
+    "scheme": "namecard",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
